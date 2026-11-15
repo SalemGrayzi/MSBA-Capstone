@@ -10,3 +10,4 @@ hydralit-components==1.0.10
 hydralit==1.0.14
 streamlit-metrics==0.1.0
 altair==4.2.2
+millify
