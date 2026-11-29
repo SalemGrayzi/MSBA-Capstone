@@ -8,6 +8,6 @@ bokeh==2.4.3
 markdown==3.5.2
 hydralit-components==1.0.10
 hydralit==1.0.14
-streamlit-metrics==0.1.0
+streamlit-metrics
 altair==4.2.2
 millify
