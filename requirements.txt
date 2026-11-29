@@ -7,7 +7,7 @@ seaborn==0.13.2
 matplotlib==3.7.5
 bokeh==2.4.3
 markdown==3.5.2
-hydralit-components==1.0.10
+hydralit-components==1.0.9
 hydralit==1.0.14
 altair==4.2.2
 millify
