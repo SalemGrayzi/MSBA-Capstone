@@ -12,7 +12,7 @@ import matplotlib.pyplot as plt
 import markdown
 import hydralit_components as hc
 import time
-from streamlit_metrics import metric, metric_row
+#from streamlit_metrics import metric, metric_row
 import io
 import hydralit as hy
 from millify import millify
